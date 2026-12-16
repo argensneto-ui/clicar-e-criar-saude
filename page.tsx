@@ -8,7 +8,7 @@ import {
   Sparkles, Stethoscope, X
 } from 'lucide-react';
 
-const WHATSAPP_NUMBER = ''; // Configure com DDI + DDD + número, somente dígitos. Ex.: 5521999999999
+const WHATSAPP_NUMBER = '5521991890472'; // Configure com DDI + DDD + número, somente dígitos. Ex.: 5521999999999
 
 const services = [
   { icon: MonitorCog, title: 'Suporte e infraestrutura de TI', text: 'Computadores, redes, impressoras, manutenção preventiva e suporte remoto ou presencial.' },
